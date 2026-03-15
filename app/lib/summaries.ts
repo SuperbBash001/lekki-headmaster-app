@@ -50,5 +50,125 @@ The error is discovered after 500 copies are printed. Mrs. Gloss, the MD, is fur
       { q: "Why is Mrs. Gloss so concerned about the newsletter?", a: "Because Stardom Schools relies on its image to attract wealthy Lekki families." }
     ],
     studyTip: "Compare Bepo's reaction to the error with Mr. Fafore's nonchalant attitude. This is a classic 'character foil' setup."
+  },
+  {
+    id: 4,
+    title: "A Case of Visa Denied",
+    content: `The focus shifts to the hurdles of migration. Bepo receives a call from Mrs. Ignatius, whose family's relocation plans were shattered. During visa processing, a mandatory DNA test revealed her husband was not the biological father of one of their children, leading to a destroyed marriage and denied visa. This subplot highlights the devastating personal secrets the 'Japa' process can uncover.`,
+    keyCharacters: ["Bepo Adewale", "Mrs. Ignatius", "Mr. Ignatius"],
+    themes: ["Migration/Japa", "Family Secrets", "Deception"],
+    examQuestions: [
+      { q: "What event halts the Ignatius family's relocation plans?", a: "A mandatory DNA test for the visa application revealed a paternity secret, ruining the marriage." },
+      { q: "What is the broader significance of the Ignatius subplot?", a: "It illustrates how the grueling migration process can expose devastating, hidden personal secrets." }
+    ],
+    studyTip: "Analyze how the 'Japa' syndrome acts as a catalyst for revealing hidden truths in the narrative."
+  },
+  {
+    id: 5,
+    title: "Snake in the Roof",
+    content: `A physical crisis occurs when a snake is found in the school roof. This serves as a metaphor for hidden dangers—whether venomous staff gossip or structural neglect. It forces management to reevaluate safety. For Bepo, it recalls unethical ritualistic practices he saw at Beesway Group of School, reinforcing his belief in schools as sanctuaries of logic.`,
+    keyCharacters: ["Bepo Adewale", "School Management", "Stardom Staff"],
+    themes: ["Hidden Dangers", "Institutional Neglect", "Superstition vs. Logic"],
+    examQuestions: [
+      { q: "What does the snake in the roof symbolize?", a: "It is a metaphor for hidden dangers, representing both toxic staff gossip and institutional/structural neglect." },
+      { q: "How does the snake incident connect to Bepo's past?", a: "It reminds him of the unethical, ritualistic practices he witnessed at Beesway Group of School." }
+    ],
+    studyTip: "Pay attention to the author's use of animals as metaphors for human behavior and institutional decay."
+  },
+  {
+    id: 6,
+    title: "Ade as Well as Jide: COMES vs. COME",
+    content: `This chapter addresses pedagogical integrity. Mr. Fafore, the English teacher, is accused by an arrogant parent of teaching incorrect grammar. The parent insists the verb should be plural ('come'), but Fafore correctly taught the singular ('comes') because 'as well as Jide' is parenthetical. Bepo courageously intervenes to vindicate Fafore against the MD's initial order to dismiss him.`,
+    keyCharacters: ["Bepo Adewale", "Mr. Fafore", "The Arrogant Parent", "The MD"],
+    themes: ["Pedagogical Integrity", "Class and Status", "Courage"],
+    examQuestions: [
+      { q: "What specific grammar rule causes the conflict?", a: "The use of singular verbs with parenthetical phrases like 'as well as'." },
+      { q: "How does Bepo demonstrate integrity in this chapter?", a: "He defends the truth and his colleague against a wealthy parent and the MD, prioritizing academic correctness over business interests." }
+    ],
+    studyTip: "Contrast the MD's reaction to the wealthy parent with Bepo's reaction to highlight the conflict between academic integrity and running a school as a business."
+  },
+  {
+    id: 7,
+    title: "Ritualists",
+    content: `The local community is gripped by rumors of ritualistic activities, leading to widespread fear. This chapter explores the impact of superstition on the educational environment. Bepo works to maintain order and rational discourse, guiding the community through the fog of societal panic.`,
+    keyCharacters: ["Bepo Adewale", "The Local Community"],
+    themes: ["Superstition", "Fear", "Rationality"],
+    examQuestions: [
+      { q: "How do the rumors of ritualists affect the school?", a: "They create widespread panic and fear, allowing superstition to disrupt the educational environment." },
+      { q: "What role does Bepo play during the community crisis?", a: "He acts as the voice of reason, attempting to maintain order and rational thought." }
+    ],
+    studyTip: "Consider how Bepo's commitment to logic serves as an anchor for his students and colleagues during times of societal panic."
+  },
+  {
+    id: 8,
+    title: "Missions Unaccomplished",
+    content: `Bepo reflects on professional failures, specifically a failed attempt to start his own school with a colleague that collapsed due to financial hurdles. This failure adds to his anxiety: if he leaves Nigeria now, will his 'mission' at Stardom also remain unaccomplished?`,
+    keyCharacters: ["Bepo Adewale", "Former Colleague"],
+    themes: ["Failure", "Purpose", "Anxiety over Leaving"],
+    examQuestions: [
+      { q: "What past professional failure haunts Bepo?", a: "A failed attempt to start his own school alongside a colleague due to financial difficulties." },
+      { q: "How does his past failure influence his feelings about the 'Japa' wave?", a: "It fuels his anxiety that migrating now would mean leaving another mission (shaping Stardom's students) unaccomplished." }
+    ],
+    studyTip: "Connect Bepo's internal conflict here with the overarching dilemma of the novel: the choice between seeking personal success abroad and creating purposeful impact at home."
+  },
+  {
+    id: 9,
+    title: "Laughing Waterfalls",
+    content: `The school organizes an excursion to Ikogosi Warm Springs ('Laughing Waterfalls'). This trip provides symbolic respite and reflection. The natural beauty of Nigeria serves as a silent argument for staying, reminding Bepo of the 'acrobatic beauty' Ikenna Egbu spoke of previously.`,
+    keyCharacters: ["Bepo Adewale", "Students", "Ikenna Egbu (Mentioned)"],
+    themes: ["Nature", "National Pride", "Reflection"],
+    examQuestions: [
+      { q: "What is the symbolic significance of the trip to Ikogosi Warm Springs?", a: "It offers a peaceful respite and showcases Nigeria's beauty, acting as a silent, emotional argument for Bepo to stay." },
+      { q: "Whose words are recalled by Bepo during the excursion?", a: "Ikenna Egbu's words regarding the 'acrobatic beauty' of the country." }
+    ],
+    studyTip: "Analyze how the serene physical setting of the warm springs directly contrasts with the urban stress of Lagos and the bureaucratic nightmare of migration."
+  },
+  {
+    id: 10,
+    title: "Passport Pains",
+    content: `Bepo confronts the grueling process of obtaining travel documents. Through accounts of systemic inefficiency at the immigration office, the author highlights bureaucratic hurdles that make leaving as painful as staying. Bepo’s hesitation to renew his passport represents his subconscious desire to stay.`,
+    keyCharacters: ["Bepo Adewale", "Immigration Officials"],
+    themes: ["Bureaucracy", "Systemic Inefficiency", "Internal Conflict"],
+    examQuestions: [
+      { q: "What does Bepo's experience at the immigration office reveal?", a: "It exposes extreme systemic inefficiency and the frustrating bureaucratic hurdles Nigerian citizens face." },
+      { q: "What psychological meaning is attributed to Bepo's hesitation to renew his passport?", a: "It is a physical manifestation of his subconscious desire to remain in Nigeria." }
+    ],
+    studyTip: "Examine the irony presented in this chapter: the process of trying to escape a difficult system is itself overwhelmingly difficult."
+  },
+  {
+    id: 11,
+    title: "Point of No Return",
+    content: `Students visit the Black Heritage Museum in Badagry. Standing at the 'Point of No Return,' Bepo is struck by parallels between historical slavery and modern migration. He reflects on how both involve a severance of heritage and identity, viewing his potential relocation as an 'exile' rather than an escape.`,
+    keyCharacters: ["Bepo Adewale", "Students"],
+    themes: ["History", "Identity", "Migration as Exile"],
+    examQuestions: [
+      { q: "What historical tragedy does Bepo compare to modern migration while in Badagry?", a: "The transatlantic slave trade." },
+      { q: "How does Bepo's perspective on 'Japa' shift during the museum visit?", a: "He begins to view relocation as a severance of identity and a form of exile, rather than simply an escape for a better life." }
+    ],
+    studyTip: "This is a pivotal chapter for thematic analysis. Be prepared to write about the metaphor comparing the modern brain drain to historical slavery."
+  },
+  {
+    id: 12,
+    title: "The Grand Farewell",
+    content: `The school organizes a farewell with cultural performances like the 'Canoe Dance'. The MD gives a touching speech and presents Bepo with a $10,000 cheque. Bepo heads to the airport, haunted by nightmares of the slave trade and the gratitude of his students.`,
+    keyCharacters: ["Bepo Adewale", "The MD", "Students"],
+    themes: ["Gratitude", "Departure", "Guilt"],
+    examQuestions: [
+      { q: "What significant parting gift does the MD give Bepo?", a: "A cheque for $10,000." },
+      { q: "What plagues Bepo's mind as he heads toward the airport?", a: "He is haunted by nightmares of the slave trade and overwhelmed by the gratitude of the students he is leaving behind." }
+    ],
+    studyTip: "Notice how the massive financial allure of the $10,000 cheque is placed in direct tension with Bepo's emotional guilt and historical reflections."
+  },
+  {
+    id: 13,
+    title: "Dawn",
+    content: `In a dramatic twist, Bepo returns to the school on Monday morning, declaring he 'cannot abandon his mission' to shape Nigerian youth. The novel ends with 'Dawn,' symbolizing a new beginning where Bepo chooses vocational purpose over the economic allure of the UK.`,
+    keyCharacters: ["Bepo Adewale", "Students", "School Staff"],
+    themes: ["Purpose", "Patriotism", "Sacrifice"],
+    examQuestions: [
+      { q: "What is the climax and resolution of Bepo's migration dilemma?", a: "He abandons his flight at the airport and returns to the school, choosing to stay in Nigeria to shape its youth." },
+      { q: "What does the title 'Dawn' symbolize in the final chapter?", a: "A new beginning, representing Bepo's renewed commitment to his vocational purpose over economic migration." }
+    ],
+    studyTip: "Evaluate the ending: Does Bepo's decision represent a triumph of purpose or a tragic sacrifice of a better life? Use evidence from his internal monologues to support your stance."
   }
 ];

@@ -1,17 +1,24 @@
 "use client";
 
 import Link from 'next/link';
+import Navbar from './components/Navbar';
+import { Countdown } from './components/Countdown';
+import { StudyTips }  from './components/StudyTips';
+import Footer from './components/Footer';
 import { BookOpen, Gamepad2, Timer, Download, Star, GraduationCap, ChevronRight } from 'lucide-react';
 
 export default function Home() {
   return (
     <div className="min-h-screen bg-[#F8F9FF]">
+      <Navbar />
       {/* HERO SECTION */}
       <section className="pt-20 pb-32 px-6">
         <div className="max-w-7xl mx-auto text-center">
+          
           <div className="inline-flex items-center gap-2 bg-[#6C63FF]/10 text-[#6C63FF] px-4 py-2 rounded-full mb-8">
             <Star size={16} fill="currentColor" />
             <span className="text-xs font-black uppercase tracking-widest">The #1 JAMB 2026 Companion</span>
+            <Countdown />
           </div>
           <h1 className="text-6xl md:text-8xl font-black text-[#1E1E2F] mb-8 tracking-tighter">
             Don't just read it.<br />
@@ -31,6 +38,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <StudyTips />
 
       {/* BENTO GRID MODULES */}
       <section className="max-w-7xl mx-auto px-6 pb-32">
@@ -125,6 +134,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <Footer />
     </div>
   );
 }

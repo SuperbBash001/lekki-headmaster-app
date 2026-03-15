@@ -2,13 +2,15 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { GraduationCap, LayoutGrid, Zap, Download } from 'lucide-react';
+import { GraduationCap, LayoutGrid, Zap, Download,Users, FileQuestion } from 'lucide-react';
 
 export default function Navbar() {
   const pathname = usePathname();
 
   const navLinks = [
     { name: 'Summaries', href: '/summary', icon: <LayoutGrid size={18} /> },
+    { name: 'Likely Questions', href: '/questions', icon: <FileQuestion size={18} /> },
+    { name: 'Characters', href: '/characters', icon: <Users size={18} /> },
     { name: 'Arcade', href: '/games', icon: <Zap size={18} /> },
     { name: 'CBT Practice', href: '/cbt', icon: <GraduationCap size={18} /> },
   ];
@@ -23,7 +25,7 @@ export default function Navbar() {
             <GraduationCap size={20} />
           </div>
           <span className="font-black text-[#1E1E2F] tracking-tight text-lg">
-            Lekki<span className="text-[#6C63FF]">Head</span>
+            Lit<span className="text-[#6C63FF]">Ace</span>
           </span>
         </Link>
 
