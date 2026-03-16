@@ -2,7 +2,7 @@ import { MetadataRoute } from 'next'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   // Replace this with your actual Vercel URL once it's live
-  const baseUrl = 'https://lekki-headmaster-app-3dz3.vercel.app/' 
+  const baseUrl = 'https://litace.vercel.app/' 
 
   return [
     {

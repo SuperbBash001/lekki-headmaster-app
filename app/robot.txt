@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lekki-headmaster-app-3dz3.vercel.app/sitemap.xml
+Sitemap: https://litace.vercel.app/sitemap.xml
