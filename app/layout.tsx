@@ -7,10 +7,10 @@ import Footer from './components/Footer';
 
 export const metadata: Metadata = {
   title: {
-    default: "LitAce | The Lekki Headmaster JAMB 2026 Master Kit",
-    template: "%s | LitAce"
+    default: "LitAce: The Ultimate JAMB 2026 Guide for The Lekki Headmaster", // 61 chars - Perfect!
+    template: "%s | LitAce Academy"
   },
-  description: "Get the complete study guide for 'The Lekki Headmaster' by Kikelomo Adeyemi. Includes Chapter 1-20 summaries, 120+ likely UTME questions, and CBT practice.",
+  description: "Download the complete JAMB 2026 Master Kit for The Lekki Headmaster. Includes Chapter 1-20 summaries, 120+ likely UTME questions, and CBT practice for a 300+ score.", // 161 chars - Perfect!
   keywords: ["Lekki Headmaster summary", "JAMB 2026 novel", "The Lekki Headmaster likely questions", "JAMB Use of English 2026", "LitAce JAMB", "Lekki Headmaster PDF download"],
   authors: [{ name: "LitAce Academy" }],
   openGraph: {
