@@ -1,6 +1,6 @@
 "use client";
 
-import { FileText, Download, CheckCircle2, Lock, Star } from 'lucide-react';
+import { FileText, Download, CheckCircle2, Lock, Star, Link } from 'lucide-react';
 
 const PDF_FEATURES = [
   "All 20 Chapter Summaries",
@@ -70,9 +70,11 @@ export default function DownloadPage() {
                 </div>
               </div>
 
-              <button className="w-full bg-[#1E1E2F] text-white font-black py-5 rounded-2xl flex items-center justify-center gap-3 hover:bg-black transition-all">
+              <Link
+              href='https://paystack.shop/pay/h8mast42y8'
+               className="w-full bg-[#1E1E2F] text-white font-black py-5 rounded-2xl flex items-center justify-center gap-3 hover:bg-black transition-all">
                 <Lock size={20} /> Unlock & Download PDF
-              </button>
+              </Link>
               
               <p className="text-center text-[10px] font-bold text-gray-400 uppercase tracking-widest">
                 Secure Payment via Paystack / Flutterwave
