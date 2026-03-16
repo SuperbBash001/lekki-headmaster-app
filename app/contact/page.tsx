@@ -16,7 +16,7 @@ export default function ContactPage() {
           </a>
 
           {/* Email Card */}
-          <a href="mailto:support@litace.com.ng" className="bg-[#F3F0FF] p-8 rounded-3xl flex flex-col items-center hover:scale-105 transition-transform">
+          <a href="mailto:superbbash001@gmail.com" className="bg-[#F3F0FF] p-8 rounded-3xl flex flex-col items-center hover:scale-105 transition-transform">
             <Mail size={40} className="text-[#6C63FF] mb-4" />
             <h3 className="text-xl font-bold text-[#1E1E2F] mb-2">Email Us</h3>
             <p className="text-sm text-gray-600">For business or feedback.</p>
