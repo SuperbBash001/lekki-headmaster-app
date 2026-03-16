@@ -11,7 +11,7 @@ export default function Footer() {
           <div className="flex items-center gap-2 mb-4">
             <GraduationCap className="text-[#6C63FF]" size={32} />
             <h3 className="text-2xl font-black text-[#1E1E2F]">
-              Lekki<span className="text-[#6C63FF]">Headmaster</span>
+              Lit<span className="text-[#6C63FF]">Ace</span>
             </h3>
           </div>
           <p className="text-gray-500 max-w-sm leading-relaxed mb-6">
@@ -26,6 +26,8 @@ export default function Footer() {
             <li><Link href="/summary" className="hover:text-[#6C63FF] transition-colors">Chapter Summaries</Link></li>
             <li><Link href="/characters" className="hover:text-[#6C63FF] transition-colors">Character Map</Link></li>
             <li><Link href="/cbt" className="hover:text-[#6C63FF] transition-colors">CBT Practice</Link></li>
+            <li><Link href="/themes" className="hover:text-[#6C63FF] transition-colors">Theme</Link></li>
+            <li><Link href="/quotes" className="hover:text-[#6C63FF] transition-colors">Who said What (Quotes)</Link></li>
           </ul>
         </div>
 
@@ -41,7 +43,7 @@ export default function Footer() {
       
       <div className="max-w-7xl mx-auto px-6 mt-16 pt-8 border-t border-gray-100 flex flex-col md:flex-row justify-between items-center gap-6">
         <p className="text-[10px] text-gray-400 font-black uppercase tracking-widest">
-          © 2026 Gemini Study Systems • Not an official JAMB publication
+          © 2026 Bluesky Technologies • Not an official JAMB publication
         </p>
         <div className="flex gap-8 text-[10px] font-black text-gray-400 uppercase tracking-widest">
             <span className="hover:text-[#1E1E2F] cursor-pointer">Privacy</span>
