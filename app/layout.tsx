@@ -1,7 +1,7 @@
 import './globals.css';
 import type { Metadata } from 'next';
-import Navbar from './components/Navbar'; // Look in the local components folder
-import Footer from './components/Footer'; // Look in the local components folder
+import Navbar from './components/Navbar'; 
+import Footer from './components/Footer'; 
 
 export const metadata: Metadata = {
   title: 'Lekki Headmaster | JAMB 2026',
