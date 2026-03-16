@@ -1,4 +1,6 @@
 import './globals.css';
+import { GoogleAnalytics } from '@next/third-parties/google';
+import { Analytics } from "@vercel/analytics/next"
 import type { Metadata } from 'next';
 import Navbar from './components/Navbar'; 
 import Footer from './components/Footer'; 
@@ -40,6 +42,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           {children}
         </div>
         <Footer />
+        <GoogleAnalytics gaId="G-MFG7E59H12" />
+        <Analytics/>
       </body>
     </html>
   );
