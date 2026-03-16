@@ -2,6 +2,7 @@ import './globals.css';
 import type { Metadata } from 'next';
 import Navbar from './components/Navbar'; 
 import Footer from './components/Footer'; 
+
 export const metadata: Metadata = {
   title: {
     default: "LitAce | The Lekki Headmaster JAMB 2026 Master Kit",
@@ -23,14 +24,18 @@ export const metadata: Metadata = {
       },
     ],
   },
-  robots: "index, follow", // Tells Google to show your site in search results
+  robots: "index, follow", 
+  // 👇 ADDED THIS LINE BELOW
+  verification: {
+    google: "b48P91SVJxtagPPlKKnqO1a2ZUlKztftQ4iNwk5t8pI", 
+  },
 };
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
       <body className="antialiased selection:bg-[#6C63FF] selection:text-white bg-[#F8F9FF]">
         <Navbar />
-        {/* pt-24 provides room for the fixed navbar */}
         <div className="pt-24 min-h-screen"> 
           {children}
         </div>
