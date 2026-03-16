@@ -2,12 +2,29 @@ import './globals.css';
 import type { Metadata } from 'next';
 import Navbar from './components/Navbar'; 
 import Footer from './components/Footer'; 
-
 export const metadata: Metadata = {
-  title: 'Lekki Headmaster | JAMB 2026',
-  description: 'Interactive study guide for the 2026 JAMB literature novel.',
+  title: {
+    default: "LitAce | The Lekki Headmaster JAMB 2026 Master Kit",
+    template: "%s | LitAce"
+  },
+  description: "Get the complete study guide for 'The Lekki Headmaster' by Kikelomo Adeyemi. Includes Chapter 1-20 summaries, 120+ likely UTME questions, and CBT practice.",
+  keywords: ["Lekki Headmaster summary", "JAMB 2026 novel", "The Lekki Headmaster likely questions", "JAMB Use of English 2026", "LitAce JAMB", "Lekki Headmaster PDF download"],
+  authors: [{ name: "LitAce Academy" }],
+  openGraph: {
+    title: "Score 100/100 in The Lekki Headmaster - LitAce",
+    description: "The #1 student-rated guide for the 2026 JAMB novel. Summaries, Questions, and CBT.",
+    type: "website",
+    locale: "en_NG",
+    images: [
+      {
+        url: "/og-image.jpg", // We can design this later
+        width: 1200,
+        height: 630,
+      },
+    ],
+  },
+  robots: "index, follow", // Tells Google to show your site in search results
 };
-
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
