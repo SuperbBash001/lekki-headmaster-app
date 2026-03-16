@@ -1,89 +1,62 @@
-"use client";
-
-import { FileText, Download, CheckCircle2, Lock, Star, Link } from 'lucide-react';
-
-const PDF_FEATURES = [
-  "All 20 Chapter Summaries",
-  "Full Character Analysis Table",
-  "150+ Solved CBT Questions",
-  "Themes & Literary Devices Glossary",
-  "Print-ready Mobile Friendly Layout"
-];
+import { CheckCircle, ShieldCheck } from 'lucide-react';
 
 export default function DownloadPage() {
+  const benefits = [
+    "Full Chapter 1-20 Simplified Summaries",
+    "120+ Likely UTME Questions & Answers",
+    "Deep-dive Character Analysis (Chief Ogba, Bepo, etc.)",
+    "Grammar Traps Explained (e.g., The 'As well as' rule)",
+    "Instant PDF Delivery to your device"
+  ];
+
   return (
-    <div className="min-h-screen bg-[#F8F9FF] py-20 px-6">
-      <div className="max-w-5xl mx-auto">
-        <div className="grid md:grid-cols-2 gap-16 items-center">
+    <main className="min-h-screen bg-[#F8F9FF] pt-32 pb-20 px-6">
+      <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+        
+        {/* Left Side: Value Proposition */}
+        <div>
+          <span className="text-[#6C63FF] font-black tracking-widest uppercase text-sm mb-4 block">Official Study Guide</span>
+          <h1 className="text-5xl font-black text-[#1E1E2F] leading-tight mb-6">
+            Secure Your 300+ in Use of English
+          </h1>
+          <p className="text-lg text-gray-600 mb-8">
+            Get the ultimate LitAce Master Kit for "The Lekki Headmaster" and stop guessing what JAMB will set this year.
+          </p>
           
-          {/* Visual Side */}
-          <div className="relative">
-            <div className="bg-[#6C63FF] rounded-[3rem] p-12 text-white shadow-2xl relative z-10 overflow-hidden">
-               <div className="absolute top-[-10%] right-[-10%] w-40 h-40 bg-white/10 rounded-full blur-3xl"></div>
-               <FileText size={80} className="mb-8 opacity-50" />
-               <h2 className="text-4xl font-black mb-4">The Complete Master Guide</h2>
-               <p className="text-white/80 mb-8 font-medium">JAMB 2026 Special Edition</p>
-               
-               <div className="space-y-4">
-                 {PDF_FEATURES.map((f, i) => (
-                   <div key={i} className="flex items-center gap-3">
-                     <CheckCircle2 size={18} className="text-[#00C2FF]" />
-                     <span className="text-sm font-bold">{f}</span>
-                   </div>
-                 ))}
-               </div>
-            </div>
-            {/* Shadow decoration */}
-            <div className="absolute bottom-[-20px] left-[5%] w-[90%] h-20 bg-[#6C63FF]/20 blur-2xl -z-0"></div>
-          </div>
-
-          {/* Download Side */}
-          <div className="space-y-8">
-            <div>
-              <span className="bg-[#FFD166]/20 text-[#D49E15] px-4 py-1 rounded-full text-xs font-black uppercase tracking-widest">
-                Premium Access
-              </span>
-              <h1 className="text-5xl font-black text-[#1E1E2F] mt-4 mb-6 leading-tight">
-                Study Offline, <br /><span className="text-[#6C63FF]">Score Higher.</span>
-              </h1>
-              <p className="text-gray-500 text-lg leading-relaxed">
-                Don't rely on data connections. Download the full guide and study anywhere. 
-                Our PDF is designed to be easily read on any phone or printed for school.
-              </p>
-            </div>
-
-            <div className="bg-white p-8 rounded-3xl border shadow-sm space-y-6">
-              <div className="flex justify-between items-center">
-                <div>
-                  <p className="text-gray-400 text-sm font-bold uppercase">Price</p>
-                  <p className="text-3xl font-black text-[#1E1E2F]">₦2,000</p>
-                </div>
-                <div className="text-right">
-                  <div className="flex text-[#FFD166] gap-1">
-                    <Star size={16} fill="currentColor" />
-                    <Star size={16} fill="currentColor" />
-                    <Star size={16} fill="currentColor" />
-                    <Star size={16} fill="currentColor" />
-                    <Star size={16} fill="currentColor" />
-                  </div>
-                  <p className="text-[10px] font-black text-gray-400 mt-1 uppercase">4.9/5 Rating</p>
-                </div>
-              </div>
-
-              <Link
-              href='https://paystack.shop/pay/h8mast42y8'
-               className="w-full bg-[#1E1E2F] text-white font-black py-5 rounded-2xl flex items-center justify-center gap-3 hover:bg-black transition-all">
-                <Lock size={20} /> Unlock & Download PDF
-              </Link>
-              
-              <p className="text-center text-[10px] font-bold text-gray-400 uppercase tracking-widest">
-                Secure Payment via Paystack / Flutterwave
-              </p>
-            </div>
-          </div>
-
+          <ul className="space-y-4 mb-8">
+            {benefits.map((benefit, i) => (
+              <li key={i} className="flex items-center gap-3 text-gray-700 font-medium">
+                <CheckCircle className="text-[#6C63FF]" size={20} />
+                {benefit}
+              </li>
+            ))}
+          </ul>
         </div>
+
+        {/* Right Side: The Checkout Card */}
+        <div className="bg-white p-8 rounded-[2rem] shadow-2xl border border-gray-100 text-center">
+          <div className="bg-green-50 text-green-700 font-bold px-4 py-2 rounded-full inline-block text-sm mb-6">
+            Available for Instant Download
+          </div>
+          
+          <h2 className="text-4xl font-black text-[#1E1E2F] mb-2">₦2,000</h2>
+          <p className="text-sm text-gray-500 mb-8">One-time payment. Yours forever.</p>
+
+          {/* YOUR PAYSTACK LINK GOES HERE */}
+          <a 
+            href="https://paystack.shop/pay/h8mast42y8" 
+            className="block w-full bg-[#1E1E2F] text-white py-4 rounded-2xl font-black text-lg hover:bg-[#6C63FF] transition-colors mb-4 shadow-lg"
+          >
+            Pay Securely with Paystack
+          </a>
+
+          <div className="flex justify-center items-center gap-2 text-sm text-gray-400 mt-6">
+            <ShieldCheck size={16} />
+            <span>Payments secured by Paystack</span>
+          </div>
+        </div>
+
       </div>
-    </div>
+    </main>
   );
 }

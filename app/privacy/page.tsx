@@ -1,28 +1,28 @@
-"use client";
-import Navbar from '@/app/components/Navbar';
-
-export default function PrivacyPage() {
+export default function TermsPage() {
   return (
-    <main className="min-h-screen bg-gray-50 pb-10 md:pt-20">
-      <Navbar />
-      <div className="max-w-2xl mx-auto p-8 bg-white shadow-sm mt-4 rounded-2xl border border-gray-100">
-        <h1 className="text-2xl font-black text-gray-900 mb-6">Privacy Policy</h1>
+    <main className="min-h-screen bg-gray-50 pt-32 pb-20 px-6">
+      <div className="max-w-3xl mx-auto bg-white p-10 rounded-3xl shadow-sm border border-gray-100">
+        <h1 className="text-4xl font-black text-[#1E1E2F] mb-8">Terms of Service</h1>
         
-        <div className="prose text-sm text-gray-600 space-y-4">
-            <p><strong>Last Updated: January 2026</strong></p>
-            <p>At Urgent 2K, we value your privacy. This policy explains how we handle your data.</p>
-            
-            <h3 className="font-bold text-gray-900 text-lg">1. Information We Collect</h3>
-            <p>We collect basic profile information (Email, Username) and demographic data (Age, Location, Interests) that you voluntarily provide to match you with relevant tasks.</p>
+        <div className="space-y-6 text-gray-600">
+          <section>
+            <h2 className="text-xl font-bold text-[#1E1E2F] mb-2">1. Digital Product Policy</h2>
+            <p>The LitAce Master Kit is a digital PDF download. Because the product is delivered instantly upon payment, all sales are final and non-refundable.</p>
+          </section>
 
-            <h3 className="font-bold text-gray-900 text-lg">2. How We Use Data</h3>
-            <p>We do NOT sell your personal email or phone number. We share <strong>anonymized</strong> demographic data with advertisers (e.g., "We have 500 users in Lagos") to secure better campaigns for you.</p>
+          <section>
+            <h2 className="text-xl font-bold text-[#1E1E2F] mb-2">2. Copyright & Usage</h2>
+            <p>This material is for personal study use only. You may not resell, redistribute, or upload this PDF to other websites or WhatsApp groups.</p>
+          </section>
 
-            <h3 className="font-bold text-gray-900 text-lg">3. Security</h3>
-            <p>Your data is stored securely using industry-standard encryption. Payments are processed manually to ensure safety.</p>
-
-            <h3 className="font-bold text-gray-900 text-lg">4. Contact</h3>
-            <p>If you have questions, please contact us at support@urgent2k.com.</p>
+          <section>
+            <h2 className="text-xl font-bold text-[#1E1E2F] mb-2">3. Accuracy of Information</h2>
+            <p>While our likely questions and summaries are highly researched for the 2026 UTME, LitAce does not guarantee specific exam scores. The guide is a study companion, not a leaked exam paper.</p>
+          </section>
+          <section>
+            <h2 className="text-xl font-bold text-[#1E1E2F] mb-2">4. Privacy</h2>
+            <p>We collect your email and phone number during checkout solely to deliver your PDF and send critical JAMB updates. We will never sell your data.</p>
+          </section>
         </div>
       </div>
     </main>

@@ -1,45 +1,27 @@
-"use client";
-import Navbar from '@/app/components/Navbar';
 import { Mail, MessageCircle, MapPin } from 'lucide-react';
 
 export default function ContactPage() {
   return (
-    <main className="min-h-screen bg-gray-50 pb-10 md:pt-20">
-      <Navbar />
-      <div className="max-w-2xl mx-auto p-6 bg-white shadow-sm mt-4 rounded-2xl border border-gray-100 text-center">
-        
-        <h1 className="text-3xl font-black text-gray-900 mb-2">Contact Support</h1>
-        <p className="text-gray-500 mb-8">Having trouble with a task or withdrawal? We are here to help 24/7.</p>
-        
-        <div className="grid gap-4">
-            {/* Email */}
-            <a href="mailto:support@urgent2k.com" className="flex items-center gap-4 p-4 bg-gray-50 rounded-xl hover:bg-gray-100 transition">
-                <div className="bg-blue-100 p-3 rounded-full text-blue-600"><Mail size={24} /></div>
-                <div className="text-left">
-                    <h3 className="font-bold text-gray-900">Email Support</h3>
-                    <p className="text-sm text-gray-500">theu2kofficial@gmail.com</p>
-                </div>
-            </a>
+    <main className="min-h-screen bg-white pt-32 pb-20 px-6">
+      <div className="max-w-4xl mx-auto text-center">
+        <h1 className="text-5xl font-black text-[#1E1E2F] mb-6">We're Here to Help</h1>
+        <p className="text-xl text-gray-500 mb-12">Having trouble with your download or need JAMB advice? Reach out to the LitAce team.</p>
 
-            {/* WhatsApp */}
-            <a href="https://wa.me/2348000000000" target="_blank" className="flex items-center gap-4 p-4 bg-green-50 rounded-xl hover:bg-green-100 transition">
-                <div className="bg-green-100 p-3 rounded-full text-green-600"><MessageCircle size={24} /></div>
-                <div className="text-left">
-                    <h3 className="font-bold text-gray-900">WhatsApp Live Chat</h3>
-                    <p className="text-sm text-gray-500">+234 800 000 0000</p>
-                </div>
-            </a>
-            
-            {/* Office */}
-            <div className="flex items-center gap-4 p-4 bg-gray-50 rounded-xl opacity-75">
-                <div className="bg-gray-200 p-3 rounded-full text-gray-600"><MapPin size={24} /></div>
-                <div className="text-left">
-                    <h3 className="font-bold text-gray-900">Head Office</h3>
-                    <p className="text-sm text-gray-500">Lagos, Nigeria (Remote First)</p>
-                </div>
-            </div>
+        <div className="grid md:grid-cols-2 gap-6 max-w-2xl mx-auto">
+          {/* WhatsApp Card */}
+          <a href="https://wa.me/2348069170039" target="_blank" rel="noreferrer" className="bg-[#E8F8F5] p-8 rounded-3xl flex flex-col items-center hover:scale-105 transition-transform">
+            <MessageCircle size={40} className="text-[#00BFA5] mb-4" />
+            <h3 className="text-xl font-bold text-[#1E1E2F] mb-2">WhatsApp Support</h3>
+            <p className="text-sm text-gray-600">Fastest response time.</p>
+          </a>
+
+          {/* Email Card */}
+          <a href="mailto:support@litace.com.ng" className="bg-[#F3F0FF] p-8 rounded-3xl flex flex-col items-center hover:scale-105 transition-transform">
+            <Mail size={40} className="text-[#6C63FF] mb-4" />
+            <h3 className="text-xl font-bold text-[#1E1E2F] mb-2">Email Us</h3>
+            <p className="text-sm text-gray-600">For business or feedback.</p>
+          </a>
         </div>
-
       </div>
     </main>
   );

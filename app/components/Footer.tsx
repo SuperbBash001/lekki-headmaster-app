@@ -1,54 +1,65 @@
-"use client";
-
-import Link from 'next/link'; // CRUCIAL: This must be at the top
-import { BookOpen, GraduationCap } from 'lucide-react';
+import Link from 'next/link';
+import { GraduationCap } from 'lucide-react';
 
 export default function Footer() {
+  const currentYear = new Date().getFullYear(); // Automatically says 2026
+
   return (
-    <footer className="bg-white border-t py-16 mt-20">
-      <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
-        <div className="col-span-1 md:col-span-2">
-          <div className="flex items-center gap-2 mb-4">
-            <GraduationCap className="text-[#6C63FF]" size={32} />
-            <h3 className="text-2xl font-black text-[#1E1E2F]">
+    <footer className="bg-[#1E1E2F] text-white pt-16 pb-8 px-6 mt-20">
+      <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10 border-b border-gray-700 pb-12 mb-8">
+        
+        {/* Brand Section */}
+        <div className="md:col-span-1">
+          <Link href="/" className="flex items-center gap-2 mb-4">
+            <div className="bg-[#6C63FF] p-1.5 rounded-lg text-white">
+              <GraduationCap size={20} />
+            </div>
+            <span className="font-black text-white tracking-tight text-xl">
               Lit<span className="text-[#6C63FF]">Ace</span>
-            </h3>
-          </div>
-          <p className="text-gray-500 max-w-sm leading-relaxed mb-6">
-            The ultimate companion for JAMB 2026. Master the novel through gamified learning, 
-            interactive summaries, and strict CBT simulations.
+            </span>
+          </Link>
+          <p className="text-gray-400 text-sm leading-relaxed mb-6">
+            The ultimate JAMB 2026 study guide for "The Lekki Headmaster". Stop guessing, start scoring.
           </p>
         </div>
-        
+
+        {/* Quick Links */}
         <div>
-          <h4 className="font-bold text-[#1E1E2F] mb-6 uppercase text-xs tracking-[0.2em]">Study Tools</h4>
-          <ul className="space-y-4 text-sm font-bold text-gray-400">
+          <h3 className="font-bold text-lg mb-4 text-white">Study Resources</h3>
+          <ul className="space-y-3 text-sm text-gray-400">
             <li><Link href="/summary" className="hover:text-[#6C63FF] transition-colors">Chapter Summaries</Link></li>
-            <li><Link href="/characters" className="hover:text-[#6C63FF] transition-colors">Character Map</Link></li>
+            <li><Link href="/questions" className="hover:text-[#6C63FF] transition-colors">Likely Questions</Link></li>
+            <li><Link href="/characters" className="hover:text-[#6C63FF] transition-colors">Character Analysis</Link></li>
             <li><Link href="/cbt" className="hover:text-[#6C63FF] transition-colors">CBT Practice</Link></li>
-            <li><Link href="/themes" className="hover:text-[#6C63FF] transition-colors">Theme</Link></li>
-            <li><Link href="/quotes" className="hover:text-[#6C63FF] transition-colors">Who said What (Quotes)</Link></li>
+            <li><Link href="/themes" className="hover:text-[#6C63FF] transition-colors">Book Theme</Link></li>
+            <li><Link href="/quotes" className="hover:text-[#6C63FF] transition-colors">Who Said What (Quotes)</Link></li>
           </ul>
         </div>
 
+        {/* Support */}
         <div>
-          <h4 className="font-bold text-[#1E1E2F] mb-6 uppercase text-xs tracking-[0.2em]">Community</h4>
-          <ul className="space-y-4 text-sm font-bold text-gray-400">
-            <li className="hover:text-[#6C63FF] cursor-pointer">WhatsApp Group</li>
-            <li className="hover:text-[#6C63FF] cursor-pointer">JAMB 2026 Updates</li>
-            <li className="text-[#6C63FF] italic">Made for Students</li>
+          <h3 className="font-bold text-lg mb-4 text-white">Support</h3>
+          <ul className="space-y-3 text-sm text-gray-400">
+            <li><Link href="/contact" className="hover:text-[#6C63FF] transition-colors">Contact Us</Link></li>
+            <li><Link href="/contact" className="hover:text-[#6C63FF] transition-colors">Report an Issue</Link></li>
+            <li><a href="https://wa.me/2348069170039" target="_blank" rel="noreferrer" className="hover:text-[#6C63FF] transition-colors">WhatsApp Help</a></li>
+          </ul>
+        </div>
+
+        {/* Legal */}
+        <div>
+          <h3 className="font-bold text-lg mb-4 text-white">Legal</h3>
+          <ul className="space-y-3 text-sm text-gray-400">
+            <li><Link href="/privacy" className="hover:text-[#6C63FF] transition-colors">Terms of Service</Link></li>
+            <li><Link href="/privacy" className="hover:text-[#6C63FF] transition-colors">Privacy Policy</Link></li>
           </ul>
         </div>
       </div>
-      
-      <div className="max-w-7xl mx-auto px-6 mt-16 pt-8 border-t border-gray-100 flex flex-col md:flex-row justify-between items-center gap-6">
-        <p className="text-[10px] text-gray-400 font-black uppercase tracking-widest">
-          © 2026 Bluesky Technologies • Not an official JAMB publication
-        </p>
-        <div className="flex gap-8 text-[10px] font-black text-gray-400 uppercase tracking-widest">
-            <span className="hover:text-[#1E1E2F] cursor-pointer">Privacy</span>
-            <span className="hover:text-[#1E1E2F] cursor-pointer">Terms</span>
-        </div>
+
+      {/* Copyright */}
+      <div className="max-w-6xl mx-auto text-center md:text-left flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
+        <p>© {2026} Bluesky Technologies. All rights reserved.</p>
+        <p className="mt-2 md:mt-0">Not affiliated with JAMB. For educational purposes only.</p>
       </div>
     </footer>
   );
