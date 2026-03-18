@@ -4,14 +4,12 @@ import Link from 'next/link';
 import Navbar from './components/Navbar';
 import { Countdown } from './components/Countdown';
 import { StudyTips } from './components/StudyTips';
-import Footer from './components/Footer';
 import { 
   BookOpen, 
   Gamepad2, 
   Timer, 
   Download, 
   Star, 
-  GraduationCap, 
   ChevronRight, 
   Zap 
 } from 'lucide-react';
@@ -25,17 +23,25 @@ export default function Home() {
       <section className="pt-24 pb-16 md:pt-32 md:pb-32 px-6">
         <div className="max-w-7xl mx-auto text-center">
           
-          {/* Animated Badge */}
-          <div className="inline-flex items-center gap-2 bg-[#6C63FF]/10 text-[#6C63FF] px-4 py-2 rounded-full mb-8 animate-pulse">
-            <Star size={14} fill="currentColor" />
-            <span className="text-[10px] md:text-xs font-black uppercase tracking-widest">
-              The #1 JAMB 2026 Companion
-            </span>
-            <Countdown />
+          {/* FIXED Animated Badge: Added wrapping and better spacing */}
+          <div className="inline-flex flex-wrap items-center justify-center gap-x-3 gap-y-2 bg-[#6C63FF]/10 text-[#6C63FF] px-5 py-2.5 rounded-full mb-10 animate-pulse border border-[#6C63FF]/20">
+            <div className="flex items-center gap-2">
+              <Star size={14} fill="currentColor" />
+              <span className="text-[10px] md:text-xs font-black uppercase tracking-[0.15em] whitespace-nowrap">
+                The #1 JAMB 2026 Companion
+              </span>
+            </div>
+            
+            {/* Elegant Separator - hidden on tiny screens */}
+            <div className="hidden sm:block w-[1px] h-3 bg-[#6C63FF]/30"></div>
+            
+            <div className="flex items-center font-mono font-bold text-[10px] md:text-xs min-w-fit">
+              <Countdown />
+            </div>
           </div>
 
-          {/* Responsive Heading: Fixed for Mobile */}
-          <h1 className="text-4xl md:text-8xl font-black text-[#1E1E2F] mb-6 tracking-tighter leading-[1.1]">
+          {/* Responsive Heading */}
+          <h1 className="text-5xl md:text-8xl font-black text-[#1E1E2F] mb-6 tracking-tighter leading-[1.1]">
             Don't just read it.<br />
             <span className="text-[#6C63FF]">Master it.</span>
           </h1>
@@ -45,11 +51,11 @@ export default function Home() {
             Summaries, games, and strict CBT practice in one place.
           </p>
 
-          {/* Responsive Buttons: Stacks on Mobile */}
+          {/* Action Buttons */}
           <div className="flex flex-col md:flex-row justify-center gap-4 w-full max-w-md mx-auto md:max-w-none">
             <Link 
               href="/summary" 
-              className="bg-[#6C63FF] text-white px-10 py-5 rounded-2xl text-lg font-bold flex items-center justify-center gap-2 shadow-lg shadow-[#6C63FF]/20 hover:scale-105 transition-all"
+              className="bg-[#6C63FF] text-white px-10 py-5 rounded-2xl text-lg font-bold flex items-center justify-center gap-2 shadow-lg shadow-[#6C63FF]/20 hover:scale-105 hover:bg-[#5a52d6] transition-all"
             >
               Start Studying <ChevronRight size={20} />
             </Link>
@@ -64,15 +70,15 @@ export default function Home() {
       </section>
 
       {/* --- STUDY TIPS COMPONENT --- */}
-      <div className="px-6">
+      <div className="px-6 mb-20">
         <StudyTips />
       </div>
 
       {/* --- BENTO GRID MODULES --- */}
-      <section className="max-w-7xl mx-auto px-6 py-20">
+      <section className="max-w-7xl mx-auto px-6 py-10">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           
-          {/* Main Summary Card - Responsive Col Span */}
+          {/* Main Summary Card */}
           <Link href="/summary" className="md:col-span-2 group">
             <div className="bg-white p-8 md:p-10 rounded-[2.5rem] border border-gray-100 shadow-sm hover:shadow-xl transition-all h-full flex flex-col justify-between">
               <div>
@@ -123,7 +129,7 @@ export default function Home() {
             </div>
           </Link>
 
-          {/* PDF Download Card - Full Width on Mobile */}
+          {/* PDF Download Card */}
           <Link href="/download" className="md:col-span-2 group">
             <div className="bg-white p-8 md:p-10 rounded-[2.5rem] border-2 border-dashed border-gray-200 h-full flex flex-col md:flex-row items-center gap-8 hover:border-[#6C63FF] transition-all">
               <div className="bg-[#FFD166]/20 p-8 rounded-3xl w-full md:w-auto flex justify-center">
@@ -161,8 +167,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      <Footer />
     </div>
   );
 }
