@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://litace.vercel.app/sitemap.xml
+Sitemap: https://litace.sbs/sitemap.xml
