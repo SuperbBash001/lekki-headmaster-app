@@ -537,5 +537,243 @@ export const QUESTION_BANK = [
     options: ["Because he represents the \"Voice of the People\"—the sharp, witty, and critical observer of society", "Because he teaches the core science subjects", "Because he is the only character who travels abroad", "Because he is the principal of the school"],
     answer: "Because he represents the \"Voice of the People\"—the sharp, witty, and critical observer of society",
     explanation: "His character often holds the key to the novel's social themes."
+  },
+  {
+    id: 78,
+    question: "How does the author use Bepo’s physical frame (tall, ponderous) to reflect his mental state in Chapter 1?",
+    options: ["His 'ponderous' walk and 'drooped head' symbolize his heavy emotional burden", "His height symbolizes his superiority over the other teachers", "His physical size represents his physical health and fitness", "His slow movements suggest he is physically ill"],
+    answer: "His 'ponderous' walk and 'drooped head' symbolize his heavy emotional burden",
+    explanation: "The physical description mirrors the internal gravity of his decision to abandon his 24-year legacy."
+  },
+  {
+    id: 79,
+    question: "Evaluate the 'Witch and Wizard' metaphor used by Mr. Audu.",
+    options: ["It suggests the MD’s financial management is so 'magical' it borders on the unethical", "It implies the school is haunted by actual supernatural beings", "It is a compliment to the MD's intelligence", "It refers to the students' performance in the Fine Arts department"],
+    answer: "It suggests the MD’s financial management is so 'magical' it borders on the unethical",
+    explanation: "It is a sharp critique of the way elite schools manipulate fees to maximize profit while appearing to lower costs."
+  },
+  {
+    id: 80,
+    question: "Why is the distinction between 'Ade as well as Jide comes/come' crucial to the book's theme?",
+    options: ["It represents the 'War of Integrity'—teacher's knowledge vs. parent's ignorance", "It shows that the English teacher is incompetent", "It is a hint that Ade and Jide are going to travel together", "It highlights the MD's obsession with grammar"],
+    answer: "It represents the 'War of Integrity'—teacher's knowledge vs. parent's ignorance",
+    explanation: "The novel uses a grammar rule to symbolize the broader struggle for truth in a commercialized educational system."
+  },
+  {
+    id: 81,
+    question: "Analyze the juxtaposition of Jos and London in Ikenna Egbu’s speech.",
+    options: ["Jos represents national heritage while London represents a destination of lost identity", "London is portrayed as a beautiful paradise compared to Jos", "Both cities are described as equally dangerous", "The speech argues that Jos is much wealthier than London"],
+    answer: "Jos represents national heritage while London represents a destination of lost identity",
+    explanation: "The author uses Ikenna to establish that Nigerian cities can be superior to Western ones if appreciated correctly."
+  },
+  {
+    id: 82,
+    question: "How does the 'Point of No Return' serve as a literary foreshadowing?",
+    options: ["It foreshadows Bepo’s realization that his move would be a 'no return' trip for his soul", "It predicts that Bepo will get lost at the airport", "It suggests that the students will never return from their excursion", "It hints that the school will be closed down"],
+    answer: "It foreshadows Bepo’s realization that his move would be a 'no return' trip for his soul",
+    explanation: "It connects historical African trauma with the modern trauma of professional migration."
+  },
+  {
+    id: 83,
+    question: "What does the 'Snake in the Roof' incident reveal about faculty dynamics?",
+    options: ["It reveals the school is a 'hive' of gossip and hidden tensions", "It shows the teachers are experts in wildlife management", "It proves that the MD cares more about animals than staff", "It indicates that the teachers are united and have no secrets"],
+    answer: "It reveals the school is a 'hive' of gossip and hidden tensions",
+    explanation: "The snake acts as a catalyst that forces the teachers to look at the 'rot' in their own environment."
+  },
+  {
+    id: 84,
+    question: "Critically analyze Bepo’s decision from a 'Nation Building' perspective.",
+    options: ["The future of Nigeria depends on professionals staying to 'build' rather than 'fleeing'", "Nation building is impossible and Bepo should have left", "Only the government is responsible for nation building", "Bepo's decision to stay was a personal failure"],
+    answer: "The future of Nigeria depends on professionals staying to 'build' rather than 'fleeing'",
+    explanation: "The novel argues that if the 'Headmasters' leave, the 'Village' (Nigeria) will collapse."
+  },
+  {
+    id: 85,
+    question: "In what way does the character of Mrs. Ignatius serve as a cautionary tale?",
+    options: ["Migration can expose devastating family secrets and the 'grass isn't always greener'", "It shows that all Nigerians should get DNA tests before traveling", "It proves that elite parents are always happy", "She shows that leaving the country is always the best option"],
+    answer: "Migration can expose devastating family secrets and the 'grass isn't always greener'",
+    explanation: "Her denied visa serves as a physical representation of the failure of the 'Japa dream.'"
+  },
+  {
+    id: 86,
+    question: "How does the MD’s concern with 'earning money' affect pedagogical quality?",
+    options: ["It makes teachers feel disposable and parents feel they can dictate the curriculum", "It ensures that the school has the best technology in the world", "It makes the students study harder to earn scholarships", "It improves the relationship between the MD and the principal"],
+    answer: "It makes teachers feel disposable and parents feel they can dictate the curriculum",
+    explanation: "This tension is what Bepo has to navigate to keep the school from becoming a mere business."
+  },
+  {
+    id: 87,
+    question: "Analyze the recurring motif of 'Laughter' in the novel.",
+    options: ["It represents the resilience of the Nigerian spirit and acts as a 'balm'", "It is used to show that the characters are not taking the crisis seriously", "It indicates that the school is a comedy club", "It shows that Bepo is losing his mind"],
+    answer: "It represents the resilience of the Nigerian spirit and acts as a 'balm'",
+    explanation: "Laughter is used as a tool to cope with the 'Dusk' of their economic reality."
+  },
+  {
+    id: 88,
+    question: "What does 'Oluwa gba mi o' suggest about Bepo’s psychological state?",
+    options: ["A complete surrender to a higher power due to mental exhaustion", "Bepo is trying to start a new religion", "He is angry at his colleagues", "He is practicing for a school play"],
+    answer: "A complete surrender to a higher power due to mental exhaustion",
+    explanation: "It shows that Bepo’s crisis was beyond his professional capacity to solve, requiring spiritual intervention."
+  },
+  {
+    id: 89,
+    question: "Why did the author choose 'Dusk' for Chapter 1 and 'Dawn' for the conclusion?",
+    options: ["To track Bepo’s transition from the 'end' of his life to the 'rebirth' of his mission", "Because Bepo prefers working at night", "To show the school's opening and closing hours", "To highlight the lack of electricity in the school"],
+    answer: "To track Bepo’s transition from the 'end' of his life to the 'rebirth' of his mission",
+    explanation: "It mirrors the natural cycle of day and night, suggesting that even the darkest times can lead to a new morning."
+  },
+  {
+    id: 90,
+    question: "How does the 'Arts vs. Sciences' debate reflect Bepo’s internal values?",
+    options: ["He values holistic education and believes both poets and physicists are needed", "He thinks Arts are useless compared to Sciences", "He believes Sciences are the only way to get a visa", "He wants to fire all the Arts teachers"],
+    answer: "He values holistic education and believes both poets and physicists are needed",
+    explanation: "It is his way of leaving a legacy of intellectual balance before he thought he was leaving."
+  },
+  {
+    id: 91,
+    question: "What is the significance of Bepo’s wife being a nurse in the UK?",
+    options: ["It highlights the sector where the Nigerian brain drain is most acute", "It proves she was not smart enough to be a doctor", "It shows that the UK has no nurses of its own", "It is an irrelevant detail used to fill space"],
+    answer: "It highlights the sector where the Nigerian brain drain is most acute",
+    explanation: "It grounds the novel in the current reality of Nigerian medical professionals relocating in thousands."
+  },
+  {
+    id: 92,
+    question: "Evaluate the author’s tone during the description of the immigration office.",
+    options: ["Critical and weary, reflecting frustration with institutional dysfunction", "Joyful and excited about the prospect of travel", "Scientific and objective", "Humorous and lighthearted"],
+    answer: "Critical and weary, reflecting frustration with institutional dysfunction",
+    explanation: "This tone helps the reader empathize with the 'push factors' that drive people to leave."
+  },
+  {
+    id: 93,
+    question: "How does the 'Canoe Dance' link the past, present, and future?",
+    options: ["It connects historical survival, the migration choice, and the journey ahead", "It is a dance only for the older generation", "It shows that the school cannot afford modern dance equipment", "It represents Bepo's desire to become a fisherman"],
+    answer: "It connects historical survival, the migration choice, and the journey ahead",
+    explanation: "It is the most powerful piece of symbolism in the novel’s final act."
+  },
+  {
+    id: 94,
+    question: "What does 'The Lekki Headmaster' nickname say about the community’s view of Bepo?",
+    options: ["He was seen as a bridge between old-school discipline and modern elite education", "They thought he was unqualified to be a Principal", "It was a mean name used to mock his poverty", "They thought he lived in the school building"],
+    answer: "He was seen as a bridge between old-school discipline and modern elite education",
+    explanation: "It represents a respectful, albeit humorous, acknowledgement of his unique role."
+  },
+  {
+    id: 95,
+    question: "Analyze the significance of the $10,000 gift in Bepo’s final decision.",
+    options: ["It acts as a 'Bribe of Comfort' that he ultimately rejects for his mission", "It was the only reason he decided to stay", "It was not enough money to buy a flight ticket", "He used it to pay off the MD and take over the school"],
+    answer: "It acts as a 'Bribe of Comfort' that he ultimately rejects for his mission",
+    explanation: "It highlights the difference between material reward and vocational fulfillment."
+  },
+  {
+    id: 96,
+    question: "How does the novel address the theme of 'Reputation' through Chief Didi Ogba?",
+    options: ["It shows how a parent’s past can haunt a child’s future in schools", "It proves that all wealthy parents are criminals", "It shows that reputations can be easily bought with money", "It suggests that children should be punished for their parents' crimes"],
+    answer: "It shows how a parent’s past can haunt a child’s future in schools",
+    explanation: "It adds a layer of social class tension to the school environment."
+  },
+  {
+    id: 97,
+    question: "What is the 'Acrobatic Beauty' of Nigeria as defined by the novel?",
+    options: ["A mixture of natural wonder and the complex resilience of its people", "The ability of Nigerian gymnasts to win medals", "The way the buildings in Lagos are leaning over", "A term used to describe the corrupt government"],
+    answer: "A mixture of natural wonder and the complex resilience of its people",
+    explanation: "It is the beauty that Bepo realizes he cannot find in the 'flat' and sterile life of the UK."
+  },
+  {
+    id: 98,
+    question: "In what way is Stardom Schools a microcosm of Nigeria?",
+    options: ["It has high achievements but suffers from internal greed and migration pressure", "It is located in the exact center of the country", "The MD is the President of Nigeria", "The school has its own military and currency"],
+    answer: "It has high achievements but suffers from internal greed and migration pressure",
+    explanation: "The school’s struggles are the nation’s struggles on a smaller scale."
+  },
+  {
+    id: 99,
+    question: "Analyze the role of 'Mentorship' in Bepo’s return.",
+    options: ["The realization that his students would lose their guide was more painful than losing a UK salary", "Bepo only stayed because Jide paid him to", "He realized he needed a mentor himself in London", "He decided to mentor the MD on how to be a better person"],
+    answer: "The realization that his students would lose their guide was more painful than losing a UK salary",
+    explanation: "Mentorship is shown as the ultimate 'glue' that keeps professionals in the country."
+  },
+  {
+    id: 100,
+    question: "Why did the author include the detail about Ikenna Egbu’s mother?",
+    options: ["To show that patriotism and artistic talent are nurtured by strong family backgrounds", "To reveal she was dating the Principal", "To explain why Ikenna was always late to school", "To show that women are better poets than men"],
+    answer: "To show that patriotism and artistic talent are nurtured by strong family backgrounds",
+    explanation: "It contrasts with Bepo’s family, who are pressuring him to abandon his post."
+  },
+  {
+    id: 101,
+    question: "What is the 'Dilemma of the Modern Nigerian Professional'?",
+    options: ["Choosing between personal wealth abroad and national duty at home", "Choosing which airline to use for migration", "Deciding which subject to teach in school", "Figuring out how to avoid paying taxes"],
+    answer: "Choosing between personal wealth abroad and national duty at home",
+    explanation: "Bepo is the avatar for this entire generation of Nigerians."
+  },
+  {
+    id: 102,
+    question: "Critically analyze the grammar rule 'Ade as well as Jide comes.'",
+    options: ["Linguistically, 'as well as' is a prepositional phrase, not a conjunction", "The rule is outdated and no longer used in Nigeria", "It is a plural subject because two people are mentioned", "The verb should be 'coming' regardless of the subject"],
+    answer: "Linguistically, 'as well as' is a prepositional phrase, not a conjunction",
+    explanation: "For UTME candidates, this is a likely 'Sentence Correction' or 'Concord' question."
+  },
+  {
+    id: 103,
+    question: "How does the MD’s 'shrewdness' affect the teachers' morale?",
+    options: ["They feel underpaid and exploited by a management that prioritizes profit", "It makes them feel proud to work for such a smart boss", "It encourages them to save more money", "It has no effect on how they feel about their jobs"],
+    answer: "They feel underpaid and exploited by a management that prioritizes profit",
+    explanation: "This explains why many of them are so eager for Bepo to leave and 'succeed' for them."
+  },
+  {
+    id: 104,
+    question: "Analyze the 'Point of No Return' as a psychological state.",
+    options: ["The moment when a person stops being a citizen and starts being an exile", "A state of temporary memory loss caused by stress", "The point where a teacher decides to stop grading papers", "The feeling of flying in an airplane for the first time"],
+    answer: "The moment when a person stops being a citizen and starts being an exile",
+    explanation: "Bepo avoided this state by turning back at the airport."
+  },
+  {
+    id: 105,
+    question: "What does the 'Snake in the Roof' tell us about the school’s physical setting?",
+    options: ["Even in 'posh' Lekki, the environment is subject to the wild and neglected", "Lekki is the most dangerous place in Nigeria", "The school was built on an ancient snake graveyard", "The MD intentionally put the snake there for security"],
+    answer: "Even in 'posh' Lekki, the environment is subject to the wild and neglected",
+    explanation: "It is a reminder that elite status does not protect against fundamental crises."
+  },
+  {
+    id: 106,
+    question: "Why did the author use the phrase 'acrobatic landscape'?",
+    options: ["To suggest Nigeria’s beauty is dynamic and requires 'balance' to appreciate", "To describe a place where people do gymnastics", "To highlight the lack of flat ground in Lagos", "To mock the uneven roads in Nigeria"],
+    answer: "To suggest Nigeria’s beauty is dynamic and requires 'balance' to appreciate",
+    explanation: "It is a metaphor for the way Bepo has to 'balance' his life in the school."
+  },
+  {
+    id: 107,
+    question: "Evaluate the significance of the 'Second Stanza' as a prayer.",
+    options: ["It focuses on 'Peace and Unity' over religious divide", "It is used because it is easier to sing than the first stanza", "It was chosen to annoy the religious parents", "It is only sung when the Principal is happy"],
+    answer: "It focuses on 'Peace and Unity' over religious divide",
+    explanation: "In a country with religious tensions, this ritual is shown as a tool for national cohesion."
+  },
+  {
+    id: 108,
+    question: "How does the novel treat the concept of 'Failure'?",
+    options: ["As a necessary step that shaped Bepo’s resilience but also fueled his fear", "As something that should be hidden at all costs", "As the end of a person's career", "As a choice made by lazy people"],
+    answer: "As a necessary step that shaped Bepo’s resilience but also fueled his fear",
+    explanation: "Bepo’s past failures are what made him cherish the success of Stardom so much."
+  },
+  {
+    id: 109,
+    question: "What is the ultimate message of The Lekki Headmaster?",
+    options: ["Integrity and vocation are the true measures of a successful life", "Everyone should leave Nigeria as soon as possible", "Money is the most important thing in education", "Working for a private school is better than public service"],
+    answer: "Integrity and vocation are the true measures of a successful life",
+    explanation: "It is a call to action for young Nigerians to find their 'mission' at home."
+  },
+  {
+    id: 110,
+    question: "How does the book’s dedication ('to all teachers...') relate to Bepo’s choice?",
+    options: ["It validates Bepo’s return as the ultimate act of 'building the nation'", "It suggests the author only likes teachers", "It implies that Bepo is the only good teacher in the book", "It is a general thank you to the author's own teachers"],
+    answer: "It validates Bepo’s return as the ultimate act of 'building the nation'",
+    explanation: "The author sees teachers like Bepo as the real heroes of the country."
+  },
+  {
+    id: 111,
+    question: "What does Mr. Audu's character represent in the novel?",
+    options: ["The 'Voice of the People'—a sharp and critical observer of society", "The wealthy elite who don't care about education", "A failed student who became a teacher", "The ghost of the school's founder"],
+    answer: "The 'Voice of the People'—a sharp and critical observer of society",
+    explanation: "His character often holds the key to the novel's social themes."
   }
 ];
